@@ -1,0 +1,11 @@
+description,expected_class,difficulty,top1_path,top1_score,top2_path,top2_score,top3_path,top3_score,top3_labels,success,top3_hit
+a dog running on grass,dog,easy,data/dog/dog_01.jpg,0.2773,data/dog/dog_08.jpg,0.264,data/dog/dog_09.jpg,0.2473,"dog, dog, dog",True,True
+a cat sleeping,cat,easy,data/cat/cat_20.jpg,0.3045,data/cat/cat_05.jpg,0.2476,data/cat/cat_17.jpg,0.2457,"cat, cat, cat",True,True
+a red car on the road,car,easy,data/car/car_03.jpeg,0.2725,data/car/car_02.jpeg,0.271,data/car/car_05.jpeg,0.2647,"car, car, car",True,True
+a puppy playing outside,dog,easy,data/dog/dog_01.jpg,0.2872,data/dog/dog_17.jpg,0.2736,data/dog/dog_13.jpg,0.2674,"dog, dog, dog",True,True
+a cat sitting near a window,cat,easy,data/cat/cat_05.jpg,0.2851,data/cat/cat_19.jpg,0.2689,data/cat/cat_12.jpg,0.2672,"cat, cat, cat",True,True
+a parked car,car,easy,data/car/car_02.jpeg,0.2499,data/car/car_03.jpeg,0.2449,data/car/car_13.jpeg,0.2441,"car, car, car",True,True
+a furry animal that barks,dog,hard: unusual wording,data/dog/dog_06.jpg,0.2724,data/dog/dog_05.jpg,0.2651,data/dog/dog_19.jpg,0.2608,"dog, dog, dog",True,True
+"a cat in a dark room, low light",cat,hard: low light,data/cat/cat_19.jpg,0.3288,data/cat/cat_08.jpg,0.2787,data/cat/cat_15.jpg,0.2782,"cat, cat, cat",True,True
+a dog partly hidden behind a fence,dog,hard: partly hidden,data/dog/dog_18.jpg,0.2319,data/dog/dog_09.jpg,0.2299,data/dog/dog_03.jpg,0.2297,"dog, dog, dog",True,True
+a tiny car far away in the distance,car,hard: far away,data/car/car_02.jpeg,0.2376,data/car/car_13.jpeg,0.2251,data/car/car_06.jpeg,0.223,"car, car, car",True,True
